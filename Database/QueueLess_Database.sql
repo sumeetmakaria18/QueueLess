@@ -1,2 +1,0 @@
--- CREATE DATABASE queueless_db;
-SHOW DATABASES;
